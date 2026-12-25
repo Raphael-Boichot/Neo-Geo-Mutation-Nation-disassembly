@@ -10,7 +10,7 @@ This is part of a disassembly series of games I've been grinding for years on AE
 - [disassembly of NGH-040 Sengoku 2](https://github.com/Raphael-Boichot/Neo-Geo-Sengoku-2-disassembly) (my prefered game of the series, grinded on all existing supports)
 - [disassembly of NGH-089 Pulstar](https://github.com/Raphael-Boichot/Neo-Geo-Pulstar-disassembly) (my second NGCG game, finished in hard mode)
 
-That's it. As you can see, most are early releases prior to the VS fighting mania and some have not aged very well from a 2026 gameplay point of view. I still consider these game as very representative of the golden era of video games / 2D pixel art.
+That's it. As you can see, most are early releases prior to the VS fighting mania and some have not aged very well from a 2026 gameplay point of view. But I still consider these games as very representative of the golden era of video games / 2D pixel art.
 
 ## Concerning Mutation Nation specifically
 This was my first NGCD game, bought just after selling my AES console because I had no more organs to sell. I initially wanted this game in AES but the NGCD version was virtually the same except one loading time within last level. A way to revover from my AES loss I guess... Anyway, this a very pleasant game: one button to mash as fast as possible (so a poor gameplay for 2026, but who cares), superb pixel art and good soundtrack that I still have in mind today. Very relaxing experience after work, like Robo Army and Sengoku 2.
